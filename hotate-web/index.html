@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ホタテはなぜ育てる漁業？ | HOTATE STORY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="quiz">
+
+  <header>
+    <a class="logo" href="index.html">HOTATE STORY</a>
+    <nav>
+      <a href="#quiz">QUIZ</a>
+      <a href="page2.html">ABOUT</a>
+      <a href="page3.html">GROW</a>
+    </nav>
+  </header>
+
+
+  <!-- ① タイトル画面 -->
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <!-- ホタテのアニメーションを表示する箱（このidをJSと一致させる） -->
+      <div class="hero-hotate" id="hero-lottie"></div>
+
+      <p class="sub-title">
+        DISCOVER THE SECRET OF SCALLOPS
+      </p>
+
+      <h1>
+        ホタテはなぜ<br>
+        育てる漁業なのか？
+      </h1>
+
+      <p>
+        ホタテの知られざる成長の秘密を探ろう。
+      </p>
+
+      <a href="#quiz" class="main-button">START ↓</a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ② クイズ -->
+  <section id="quiz" class="section quiz-section">
+
+    <p class="section-label">QUESTION 01</p>
+
+    <h2>クイズに挑戦！</h2>
+
+    <p class="question">
+      ホタテはなぜ「育てる漁業」と呼ばれているのでしょうか？
+    </p>
+
+    <div class="choices">
+
+      <button class="choice" data-answer="A">
+        A. 海の中で自然に育つのを待つだけだから
+      </button>
+
+      <button class="choice" data-answer="B">
+        B. 稚貝を育てて、大きくなってから収穫するから
+      </button>
+
+      <button class="choice" data-answer="C">
+        C. 海の水温を人工的に上げているから
+      </button>
+
+    </div>
+
+    <div id="quiz-result" class="result hidden">
+
+      <div id="hotate-mascot">🐚</div>
+
+      <h3 id="hotate-message"></h3>
+
+      <p id="result-description"></p>
+
+      <a id="explanation-link" href="page2.html" class="main-button hidden">
+        詳しい解説を見る →
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- ③ フッター -->
+  <footer>
+    <p>HOTATE STORY</p>
+  </footer>
+
+
+  <!-- ④ Lottieライブラリの読み込み -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+
+
+  <!-- ⑤ ホタテのアニメーション -->
+  <script>
+
+    const scallopHeroAnim = lottie.loadAnimation({
+
+      // 【修正1】HTMLのid="hero-lottie"と同じ名前にする
+      container: document.getElementById("hero-lottie"),
+
+      renderer: "svg",
+      loop: true,
+      autoplay: true,
+
+      // 【修正2】実際のファイル名（アンダースコア）に合わせる
+      path: "./lottie/hotate in sea.json"
+
+    });
+
+    // 読み込みエラーの確認
+    scallopHeroAnim.addEventListener("data_failed", () => {
+      console.error("ホタテのJSONファイルを読み込めませんでした。");
+    });
+
+    // 読み込み完了の確認
+    scallopHeroAnim.addEventListener("DOMLoaded", () => {
+      console.log("ホタテのアニメーションが正常に読み込まれました！");
+    });
+
+  </script>
+
+
+  <!-- ⑥ クイズのJavaScript -->
+  <script src="quiz.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ホタテの成長 | GROW</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="index.html">HOTATE STORY</a>
+    <nav>
+      <a href="index.html">QUIZ</a>
+      <a href="page2.html">ABOUT</a>
+      <a href="page3.html">GROW</a>
+    </nav>
+  </header>
+
+  <section class="growth-intro">
+    <p class="section-label">GROWTH STORY</p>
+    <h1>ホタテの成長を見てみよう。</h1>
+    <p>小さな稚貝から大きなホタテへ。</p>
+    <p class="scroll-guide">SCROLL TO GROW ↓</p>
+  </section>
+
+  <!-- スクロールに合わせて成長 -->
+  <section class="growth-section" id="growth">
+    <div class="growth-sticky">
+
+      <!-- 【変更】SVGを削除。ここにLottieが表示される -->
+      <div id="lottie-growth"></div>
+
+      <h2 id="growth-text">小さな稚貝</h2>
+      <p>スクロールして成長を見届けよう。</p>
+      <div class="progress">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ending">
+    <h2>そして、大きなホタテへ。</h2>
+    <p>
+      小さな稚貝から大切に育てること。
+      それがホタテの育てる漁業です。
+    </p>
+    <a href="index.html" class="main-button">もう一度見る ↑</a>
+  </section>
+
+  <!-- 参考文献 -->
+  <section class="references">
+    <p class="section-label">REFERENCES</p>
+    <h2>参考文献</h2>
+
+    <div class="reference-list">
+      <p>
+        ・tenki.jp
+        「ホタテに関する記事」
+      </p>
+
+      <a
+        href="https://tenki.jp/suppl/romisan/2018/11/20/28504.html"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        https://tenki.jp/suppl/romisan/2018/11/20/28504.html
+      </a>
+    </div>
+
+    <p class="reference-note">
+      ※本ページの制作にあたり、上記のWebサイトを参考にしました。
+    </p>
+  </section>
+
+  <footer>
+    <p>HOTATE STORY</p>
+  </footer>
+
+  <!-- 【変更】Lottieライブラリを復活（script.jsより先に読み込む） -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
